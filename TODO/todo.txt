@@ -1,0 +1,21 @@
+1. Explain The REST API
+2. Packages -- http, equitable, flutter_bloc,
+
+
+
+
+
+
+
+//Core folder -- get api calls
+
+mainly three Layers:
+
+// data folder      -> All API calls. request/response
+
+// domain folder    -> All business logic it communicate with data (folder)
+        -models folder -> all models
+        -repository    -> communicate with data and presentation also.
+        Category repository -->
+
+// presentation     -> All widgets, State Management (bloc, cubit...) it communicate with domain also also. Modular
